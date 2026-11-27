@@ -1,7 +1,7 @@
 [
  {
   "titre": "Matchs de Basket de l'ABBR",
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "date_label": "Jusqu'au 19/02/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124554",
@@ -9,7 +9,7 @@
  },
  {
   "titre": "Exposition \"Ecrite par la lumière\"",
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "date_label": "Jusqu'au 14/03/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=114145",
@@ -17,7 +17,7 @@
  },
  {
   "titre": "Brocante - Ambassade Bonchat",
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "date_label": "Jusqu'au 10/01/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=113893",
@@ -25,7 +25,7 @@
  },
  {
   "titre": "Exposition Charlotte HIS chez Causettes",
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "date_label": "Jusqu'au 02/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131532",
@@ -33,18 +33,10 @@
  },
  {
   "titre": "Concours de dessin - Au comptoir du littoral",
-  "start": "2026-11-26",
+  "start": "2026-11-27",
   "date_label": "Jusqu'au 04/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131690",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Christophe Alévêque - Familia théâtre - ANNULE",
-  "start": "2026-11-27",
-  "date_label": "Le 27/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124248",
   "source": "Office de Tourisme"
  },
  {
@@ -157,6 +149,22 @@
   "source": "Office de Tourisme"
  },
  {
+  "titre": "Programme de Noël 2026",
+  "start": "2026-12-04",
+  "date_label": "Du 04/12/2026 au 31/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=119125",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Lancement des illuminations de Noël et du Téléthon",
+  "start": "2026-12-04",
+  "date_label": "Le 04/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=88749",
+  "source": "Office de Tourisme"
+ },
+ {
   "titre": "Ciné Relax - \"Billie à la croisée des mondes\"",
   "start": "2026-12-05",
   "date_label": "Le 05/12/2026",
@@ -178,22 +186,6 @@
   "date_label": "Le 08/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131917",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Soirée ABAC - \" Les matins merveilleux\"",
-  "start": "2026-12-09",
-  "date_label": "Le 09/12/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=125649",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Les ateliers de Min'harmonie - Découvrir les 38 fleurs de Bach",
-  "start": "2026-12-12",
-  "date_label": "Le 12/12/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=130790",
   "source": "Office de Tourisme"
  }
 ]
