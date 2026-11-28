@@ -1,7 +1,7 @@
 [
  {
   "titre": "Matchs de Basket de l'ABBR",
-  "start": "2026-11-27",
+  "start": "2026-11-28",
   "date_label": "Jusqu'au 19/02/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124554",
@@ -9,7 +9,7 @@
  },
  {
   "titre": "Exposition \"Ecrite par la lumière\"",
-  "start": "2026-11-27",
+  "start": "2026-11-28",
   "date_label": "Jusqu'au 14/03/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=114145",
@@ -17,7 +17,7 @@
  },
  {
   "titre": "Brocante - Ambassade Bonchat",
-  "start": "2026-11-27",
+  "start": "2026-11-28",
   "date_label": "Jusqu'au 10/01/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=113893",
@@ -25,7 +25,7 @@
  },
  {
   "titre": "Exposition Charlotte HIS chez Causettes",
-  "start": "2026-11-27",
+  "start": "2026-11-28",
   "date_label": "Jusqu'au 02/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131532",
@@ -33,42 +33,10 @@
  },
  {
   "titre": "Concours de dessin - Au comptoir du littoral",
-  "start": "2026-11-27",
+  "start": "2026-11-28",
   "date_label": "Jusqu'au 04/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131690",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Ciné conférence - \"la règle du jeu°\"",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=125595",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Atelier collage \"Des images et des mots\" - Causettes avec Charlotte His",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131161",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Atelier dessous de verre en crochet - Médiathèque",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131749",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Confrérie du hareng côtier \"Chapitre du Hareng côtier\"",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=93540",
   "source": "Office de Tourisme"
  },
  {
@@ -186,6 +154,14 @@
   "date_label": "Le 08/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131917",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Soirée ABAC - \" Les matins merveilleux\"",
+  "start": "2026-12-09",
+  "date_label": "Le 09/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=125649",
   "source": "Office de Tourisme"
  }
 ]
