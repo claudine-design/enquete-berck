@@ -1,7 +1,7 @@
 [
  {
   "titre": "Matchs de Basket de l'ABBR",
-  "start": "2026-11-26",
+  "start": "2026-11-30",
   "date_label": "Jusqu'au 19/02/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124554",
@@ -9,7 +9,7 @@
  },
  {
   "titre": "Exposition \"Ecrite par la lumière\"",
-  "start": "2026-11-26",
+  "start": "2026-11-30",
   "date_label": "Jusqu'au 14/03/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=114145",
@@ -17,7 +17,7 @@
  },
  {
   "titre": "Brocante - Ambassade Bonchat",
-  "start": "2026-11-26",
+  "start": "2026-11-30",
   "date_label": "Jusqu'au 10/01/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=113893",
@@ -25,7 +25,7 @@
  },
  {
   "titre": "Exposition Charlotte HIS chez Causettes",
-  "start": "2026-11-26",
+  "start": "2026-11-30",
   "date_label": "Jusqu'au 02/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131532",
@@ -33,103 +33,10 @@
  },
  {
   "titre": "Concours de dessin - Au comptoir du littoral",
-  "start": "2026-11-26",
+  "start": "2026-11-30",
   "date_label": "Jusqu'au 04/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131690",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Christophe Alévêque - Familia théâtre - ANNULE",
-  "start": "2026-11-27",
-  "date_label": "Le 27/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124248",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Ciné conférence - \"la règle du jeu°\"",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=125595",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Atelier collage \"Des images et des mots\" - Causettes avec Charlotte His",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131161",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Atelier dessous de verre en crochet - Médiathèque",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131749",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Confrérie du hareng côtier \"Chapitre du Hareng côtier\"",
-  "start": "2026-11-28",
-  "date_label": "Le 28/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=93540",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "CANICROSS",
-  "start": "2026-11-29",
-  "date_label": "29 novembre",
-  "categories": [
-   "Loisirs",
-   "Sport"
-  ],
-  "lien": "https://www.oukankoi.fr/?p=168577",
-  "source": "oukankoi.fr"
- },
- {
-  "titre": "TU T’LAISSES ALLER",
-  "start": "2026-11-29",
-  "date_label": "29 novembre",
-  "categories": [
-   "Spectacles"
-  ],
-  "lien": "https://www.oukankoi.fr/?p=168574",
-  "source": "oukankoi.fr"
- },
- {
-  "titre": "BALADE EN FORÊT DU TOUQUET PARIS PLAGE",
-  "start": "2026-11-29",
-  "date_label": "29 novembre",
-  "categories": [
-   "Balades",
-   "Découverte",
-   "Visites"
-  ],
-  "lien": "https://www.oukankoi.fr/?p=168203",
-  "source": "oukankoi.fr"
- },
- {
-  "titre": "RENCONTRE AVEC LES PHOQUES",
-  "start": "2026-11-29",
-  "date_label": "29 novembre",
-  "categories": [
-   "Balades",
-   "Découverte",
-   "Visites"
-  ],
-  "lien": "https://www.oukankoi.fr/?p=168174",
-  "source": "oukankoi.fr"
- },
- {
-  "titre": "Tu t'laisses aller- Familia Théâtre",
-  "start": "2026-11-29",
-  "date_label": "Le 29/11/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124305",
   "source": "Office de Tourisme"
  },
  {
@@ -154,6 +61,22 @@
   "date_label": "Du 03/12/2026 au 31/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131883",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Programme de Noël 2026",
+  "start": "2026-12-04",
+  "date_label": "Du 04/12/2026 au 31/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=119125",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Lancement des illuminations de Noël et du Téléthon",
+  "start": "2026-12-04",
+  "date_label": "Le 04/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=88749",
   "source": "Office de Tourisme"
  },
  {
@@ -189,11 +112,43 @@
   "source": "Office de Tourisme"
  },
  {
+  "titre": "Concert \" A christmas Eve\"",
+  "start": "2026-12-11",
+  "date_label": "Le 11/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131952",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Marché de Noël",
+  "start": "2026-12-11",
+  "date_label": "Du 11/12/2026 au 13/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=85689",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Ateliers pour les enfants",
+  "start": "2026-12-12",
+  "date_label": "Le 12/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131898",
+  "source": "Office de Tourisme"
+ },
+ {
   "titre": "Les ateliers de Min'harmonie - Découvrir les 38 fleurs de Bach",
   "start": "2026-12-12",
   "date_label": "Le 12/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=130790",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Ciné Café - \"les caprices de l'enfant roi\"",
+  "start": "2026-12-15",
+  "date_label": "Le 15/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=125877",
   "source": "Office de Tourisme"
  }
 ]
