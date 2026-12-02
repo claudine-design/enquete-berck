@@ -1,11 +1,21 @@
 {
- "genere": "2026-11-14T00:50:08+01:00",
- "vendredi": "2026-11-20",
+ "genere": "2026-12-02T08:30:05+01:00",
+ "vendredi": "2026-12-04",
  "libres": [
   {
    "beds24": "Paddle",
    "nom": "Paddle (vue mer, 4 pers.)",
    "lien": "https://appart-hotel-berck.com/appartements/paddle-vue-mer-berck.html"
+  },
+  {
+   "beds24": "Hamac",
+   "nom": "Hamac (vue mer, 4 pers.)",
+   "lien": "https://appart-hotel-berck.com/appartements/hamac-vue-mer-berck.html"
+  },
+  {
+   "beds24": "Kitesurf",
+   "nom": "Kitesurf (4 pers.)",
+   "lien": "https://appart-hotel-berck.com/appartements/kitesurf-berck-plage.html"
   },
   {
    "beds24": "Albatros",
@@ -18,14 +28,14 @@
    "lien": "https://appart-hotel-berck.com/appartements/3-chambres-100m-plage-berck.html"
   },
   {
-   "beds24": "Surf",
-   "nom": "Surf (vue mer, 4 pers.)",
-   "lien": "https://appart-hotel-berck.com/appartements/surf-berck-sur-mer.html"
-  },
-  {
    "beds24": "Kingston",
    "nom": "Face Mer Exceptionnel (plain-pied, parking)",
    "lien": "https://appart-hotel-berck.com/appartements/face-mer-exceptionnel-berck.html"
+  },
+  {
+   "beds24": "Face Mer",
+   "nom": "Face Mer Esplanade (face mer, 4 pers.)",
+   "lien": "https://appart-hotel-berck.com/appartements/face-mer-esplanade-berck.html"
   },
   {
    "beds24": "Terrasse",
@@ -36,11 +46,6 @@
    "beds24": "Grand Large",
    "nom": "Hamac Face Mer (face mer, 4 pers.)",
    "lien": "https://appart-hotel-berck.com/appartements/hamac-face-mer-berck.html"
-  },
-  {
-   "beds24": "Apollo",
-   "nom": "Panoramique 2 Chambres (6 pers., parking)",
-   "lien": "https://appart-hotel-berck.com/appartements/panoramique-2-chambres-berck.html"
   }
  ]
 }
