@@ -1,7 +1,7 @@
 [
  {
   "titre": "Matchs de Basket de l'ABBR",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "date_label": "Jusqu'au 19/02/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124554",
@@ -9,7 +9,7 @@
  },
  {
   "titre": "Exposition \"Ecrite par la lumière\"",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "date_label": "Jusqu'au 14/03/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=114145",
@@ -17,40 +17,40 @@
  },
  {
   "titre": "Brocante - Ambassade Bonchat",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "date_label": "Jusqu'au 10/01/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=113893",
   "source": "Office de Tourisme"
  },
  {
-  "titre": "Exposition Charlotte HIS chez Causettes",
-  "start": "2026-12-02",
-  "date_label": "Jusqu'au 02/12/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131532",
-  "source": "Office de Tourisme"
- },
- {
   "titre": "Concours de dessin - Au comptoir du littoral",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "date_label": "Jusqu'au 04/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131690",
   "source": "Office de Tourisme"
  },
  {
-  "titre": "ANTEK - Familia Théâtre - ANNULE",
+  "titre": "Exposition \"Chantal Malfait Et Francis Crochet\" - Hôtel Régina",
   "start": "2026-12-03",
-  "date_label": "Le 03/12/2026",
+  "date_label": "Jusqu'au 31/12/2026",
   "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=130791",
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=126712",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "Téléthon 2026",
+  "start": "2026-12-03",
+  "date_label": "Jusqu'au 21/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=94385",
   "source": "Office de Tourisme"
  },
  {
   "titre": "Soirée musicale et artistique - Téléthon",
   "start": "2026-12-03",
-  "date_label": "Du 03/12/2026 au 31/12/2026",
+  "date_label": "Jusqu'au 31/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131883",
   "source": "Office de Tourisme"
@@ -69,6 +69,14 @@
   "date_label": "Le 04/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=88749",
+  "source": "Office de Tourisme"
+ },
+ {
+  "titre": "1ère exposition de modélisme",
+  "start": "2026-12-05",
+  "date_label": "Du 05/12/2026 au 06/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=132063",
   "source": "Office de Tourisme"
  },
  {
@@ -133,14 +141,6 @@
   "date_label": "Le 12/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=130790",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Ciné Café - \"les caprices de l'enfant roi\"",
-  "start": "2026-12-15",
-  "date_label": "Le 15/12/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=125877",
   "source": "Office de Tourisme"
  }
 ]
