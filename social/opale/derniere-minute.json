@@ -1,16 +1,11 @@
 {
- "genere": "2026-12-02T08:30:05+01:00",
- "vendredi": "2026-12-04",
+ "genere": "2026-12-09T12:56:24+01:00",
+ "vendredi": "2026-12-11",
  "libres": [
   {
    "beds24": "Paddle",
    "nom": "Paddle (vue mer, 4 pers.)",
    "lien": "https://appart-hotel-berck.com/appartements/paddle-vue-mer-berck.html"
-  },
-  {
-   "beds24": "Hamac",
-   "nom": "Hamac (vue mer, 4 pers.)",
-   "lien": "https://appart-hotel-berck.com/appartements/hamac-vue-mer-berck.html"
   },
   {
    "beds24": "Kitesurf",
@@ -46,6 +41,11 @@
    "beds24": "Grand Large",
    "nom": "Hamac Face Mer (face mer, 4 pers.)",
    "lien": "https://appart-hotel-berck.com/appartements/hamac-face-mer-berck.html"
+  },
+  {
+   "beds24": "Apollo",
+   "nom": "Panoramique 2 Chambres (6 pers., parking)",
+   "lien": "https://appart-hotel-berck.com/appartements/panoramique-2-chambres-berck.html"
   }
  ]
 }
