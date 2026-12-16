@@ -1,7 +1,7 @@
 [
  {
   "titre": "Matchs de Basket de l'ABBR",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 19/02/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=124554",
@@ -9,7 +9,7 @@
  },
  {
   "titre": "Exposition \"Ecrite par la lumière\"",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 14/03/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=114145",
@@ -17,7 +17,7 @@
  },
  {
   "titre": "Brocante - Ambassade Bonchat",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 10/01/2027",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=113893",
@@ -25,7 +25,7 @@
  },
  {
   "titre": "Exposition \"Chantal Malfait Et Francis Crochet\" - Hôtel Régina",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 31/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=126712",
@@ -33,7 +33,7 @@
  },
  {
   "titre": "Téléthon 2026",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 21/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=94385",
@@ -41,7 +41,7 @@
  },
  {
   "titre": "Soirée musicale et artistique - Téléthon",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 31/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131883",
@@ -49,26 +49,10 @@
  },
  {
   "titre": "Programme de Noël 2026",
-  "start": "2026-12-15",
+  "start": "2026-12-16",
   "date_label": "Jusqu'au 31/12/2026",
   "categories": [],
   "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=119125",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Un Noël magique au Kursaal",
-  "start": "2026-12-16",
-  "date_label": "Le 16/12/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131897",
-  "source": "Office de Tourisme"
- },
- {
-  "titre": "Spectacle \" Le roi d'hiver\"",
-  "start": "2026-12-16",
-  "date_label": "Le 16/12/2026",
-  "categories": [],
-  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131899",
   "source": "Office de Tourisme"
  },
  {
@@ -144,26 +128,12 @@
   "source": "Office de Tourisme"
  },
  {
-  "titre": "SOIRÉE DU NOUVEL AN : « AIME-MOI… SI TU PEUX ! »",
-  "start": "2026-12-31",
-  "date_label": "31 décembre",
-  "categories": [
-   "Danse &amp; spectacles",
-   "Repas &amp; soirées à thème"
-  ],
-  "lien": "https://www.oukankoi.fr/?p=168676",
-  "source": "oukankoi.fr"
- },
- {
-  "titre": "VENEZ PATINER AU CROTOY !",
-  "start": "2026-12-31",
-  "date_label": "31 décembre",
-  "categories": [
-   "Loisirs &amp; ateliers",
-   "Loisirs en famille"
-  ],
-  "lien": "https://www.oukankoi.fr/?p=169177",
-  "source": "oukankoi.fr"
+  "titre": "Lectures Philosophiques à partager - Musée Opale Sud",
+  "start": "2026-12-23",
+  "date_label": "Le 23/12/2026",
+  "categories": [],
+  "lien": "https://www.berck-tourisme.com/fr/sortir-et-se-divertir/agenda-annuel?_event=131128",
+  "source": "Office de Tourisme"
  },
  {
   "titre": "UN TOIT POUR 4",
