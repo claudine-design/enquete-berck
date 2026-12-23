@@ -245,7 +245,7 @@
       <option value="grande-love-room">Grande Love Room</option>
     </optgroup>
     <optgroup label="Rue Jeanne (Christelle)">
-      <option value="jeanne">Jeanne</option>
+      <option value="jeanne">Pièce Secrète</option>
       <option value="evasion">Évasion</option>
       <option value="rotonde">Rotonde</option>
       <option value="patio">Patio</option>
@@ -325,13 +325,14 @@ const apartPhotos = {
   'albatros': 1, 'apollo': 2, 'apolove': 15, 'balneo': 14,
   'cocon-romantique': 16, 'evasion': 18, 'face-mer': 7, 'famille': 62,
   'grand-large': 1, 'grande-love-room': 14, 'hamac': 1,
-  'helene': 21, 'jeanne': 16, 'kingston': 2, 'kitesurf': 41,
+  'helene': 21, 'jeanne': 17, 'kingston': 2, 'kitesurf': 41,
   'maisonnette': 13, 'mini-love-room': 9, 'paddle': 5, 'grande-roue': 17, 'escapade': 8,
   'patio': 11, 'reserve': 16, 'rotonde': 0, 'surf': 20, 'terrasse': 1
 };
 
 // Légendes des photos déco qui portent une consigne précise (numéro de photo → texte)
 const apartPhotoNotes = {
+  'jeanne': { 1:"Lit fait : couvre-lit gris, plaid blanc au pied, 4 serviettes roulées, coussins dorés + coussin blanc", 2:"Balnéo : buses propres, une bougie à chaque coin", 3:"Sauna : banc propre, 2 serviettes roulées, vitre sans trace", 4:"Salle de bain : vasque en pierre, serviette roulée, sèche-cheveux rangé sous le plan, déco dorée en place", 5:"WC : 2 rouleaux sur le réservoir, balayette à droite", 6:"Siphon de douche propre, sans cheveux", 7:"Table dressée pour 2 : assiettes noires sur sous-assiettes dorées, chandelier, LOVE, parchemin, 2 télécommandes", 8:"Mur TV : coquillages dorés, cadre QR code, télécommande, lanternes dans le meuble", 9:"Canapé : plaid blanc déplié, coussins blanc + gris", 10:"Cadre de feuilles dorées sur le mur à lattes", 11:"Lampe arc dorée sur la table de chevet", 12:"Kitchenette : plan de travail vide, Senseo en place, éponges dans le pot doré", 13:"Sous le plan : poubelle propre avec sac neuf", 14:"Four, lave-vaisselle et frigo : vides et propres", 15:"Micro-ondes propre, manique à droite", 16:"Placards : casseroles en haut, verres et couverts dorés en bas à gauche, assiettes à droite", 17:"Fenêtre : vitres sans trace, rideaux ouverts" }, // 23/12/2026 : fiche jeanne = Pièce Secrète (QR du sac Jeanne conservé)
   'escapade': { 1:"Vue d’ensemble : lit rond fait, plaids roulés, table dressée, cuisine dégagée", 2:"Table dressée pour 2 : assiettes, verres, bougies dorées, panier gourmand, cœurs dorés", 3:"Cuisine + mur TV : plan de travail vide, Senseo en place, déco du meuble TV", 4:"Four et lave-vaisselle : propres, ouverts pour la photo", 5:"Mur en pierre : soleil doré, miroir rond, lampe et tabouret bouclette à leur place", 6:"Entrée : miroir doré, étagère noire, bougeoir, tabouret bouclette", 7:"Salle de bain : lave-linge, vasque en pierre, miroir lumineux, douche marbre noir sans trace", 8:"Balnéo 2 places et sauna 2 places : buses propres, feuilles dorées, bandeau LED" },
   'famille': { 61:'Salon : grande fenêtre 4 vantaux — vitres, châssis et rebord sans trace', 62:'Chambre : les 4 petites fenêtres — vitres sans coulures, tablette bois et radiateur propres' },
   'apolove': { 14:'Table à manger : bougies allumées, couverts dressés', 15:'Balnéo : les 5 bougies allumées' },
@@ -422,7 +423,6 @@ const apartFeatures = {
   'kingston':         { panier:'classique', capacite:4, litConditional:true },
   'reserve':          { panier:'classique', capacite:4 }, // capacité à confirmer
   'albatros':         { panier:'classique', capacite:4 },
-  'jeanne':           { panier:'classique', capacite:4 },
   'grande-roue':      { panier:'loveroom',  capacite:6, balneo:true, peignoirs:2, litConditional:true,
                         note:'🛏️ <b>Lit double (chambre 1) fait</b> avec le linge fourni. 🧺 <b>Sur l’étagère de la chambre 2</b> (derrière le rideau — voir la photo n°17 de la galerie) : <b>2 packs simples</b> (2 lits 80×190) <b>+ 1 pack double pour le canapé convertible</b> (5e voyageur), déposés roulés, pas installés. Le pack double contient <b>seulement 1 grande + 1 petite serviette</b>. Les voyageurs font ces lits eux-mêmes, c’est dans le contrat.' }, // 17 rue Maréchal Juin, 5 pers, balnéo double, mini balcon — 30/10/2026
   // ───── LOVE ROOMS (9) — 2 paniers : gourmand + petit utilitaire ─────
@@ -433,6 +433,7 @@ const apartFeatures = {
   'apolove':          { panier:'loveroom',  capacite:2, balneo:true, peignoirs:2, exterieur:true }, // bain à remous — ajouté 05/09/2026, il manquait
   'mini-love-room':   { panier:'loveroom',  capacite:2, balneo:true, peignoirs:2, tapisExtra:true },
   'grande-love-room': { panier:'loveroom',  capacite:2, peignoirs:2 },
+  'jeanne':           { panier:'loveroom',  capacite:2, balneo:true, peignoirs:2, sauna:true }, // 23/12/2026 : slug jeanne = Pièce Secrète (23 rue Jeanne, love room 2 pers, sauna + balnéo) — QR du sac conservé
   'evasion':          { panier:'loveroom',  capacite:4, balneo:true, peignoirs:2, sauna:true, tapisExtra:true, litConditional:true },
   'rotonde':          { panier:'loveroom',  capacite:5, balneo:true, peignoirs:2, sauna:true, litConditional:true },
   'patio':            { panier:'loveroom',  capacite:6, balneo:true, peignoirs:2, tapisExtra:true, litConditional:true, exterieur:true } // patio
@@ -907,7 +908,7 @@ const CHAMBRES = { 'famille':3, 'apollo':2, 'grande-roue':2, 'balneo':2, 'terras
 // Love rooms : photo des bougies allumées (table + près de la balnéo quand il y en a une)
 // Pas de pare-douche (Claudine 29/09/2026) : pas d'item « pare-douche »
 const SANS_PAREDOUCHE = ['surf','kingston','cocon-romantique','terrasse','maisonnette','famille','kitesurf','apolove','reserve','grande-love-room']; // + 11/10/2026
-const BOUGIES = ['apolove','cocon-romantique','mini-love-room','grande-love-room','escapade'];
+const BOUGIES = ['jeanne','apolove','cocon-romantique','mini-love-room','grande-love-room','escapade'];
 // Lessive (Claudine 29/09/2026) : où s'étend le linge. Absent = consigne générale.
 // cave | local | auto (la machine tourne seule, on ne s'en occupe pas) | aucune (linge de lit + serviettes → blanchisserie)
 const LESSIVE = {
@@ -1861,7 +1862,7 @@ function lsGet(k, def){ try { const v = JSON.parse(localStorage.getItem(k) || 'n
 function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 // Rappels « tous logements » + ceux limités au logement choisi ; jamais ceux déjà cochés sur ce téléphone.
 // Les 10 Love Rooms (liste du site, 20/11/2026) : rappel de Claudine « seulement les Love Rooms » (21/11/2026).
-const LOVE_ROOMS = ['mini-love-room','grande-love-room','apolove','cocon-romantique','balneo','evasion','rotonde','patio','escapade','grande-roue'];
+const LOVE_ROOMS = ['jeanne','mini-love-room','grande-love-room','apolove','cocon-romantique','balneo','evasion','rotonde','patio','escapade','grande-roue'];
 function rappelsPour(s){
   if(!RAPPELS_DE || RAPPELS_DE !== presta()) return [];
   const faits = lsGet('rappels-faits', {});
