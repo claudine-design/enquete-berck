@@ -1233,6 +1233,9 @@ function imgModele(id){
 }
 // Photos modèles communes à TOUS les logements (priment sur le modèle du logement) — choix Claudine 27/09/2026.
 const MODELES_FIXES = { canape: 'modele-canape.jpg', 'etagere-linge': 'modele-etagere-grande-roue.jpg', 'bougies-piles': 'modele-bougies-balneo-apolove.jpg', 'panier-accueil': 'modele-panier-accueil.jpg' };
+// Modèles propres à un logement, fichiers du dépôt (priment sur tout le reste) — Pièce Secrète (slug jeanne), photos de Claudine 23/12/2026.
+const MODELES_LOCAUX = { jeanne: { lit:'01', balneo:'02', 'bougies-balneo':'02', sauna:'03', 'plan-sdb':'04', wc:'05', siphon:'06', 'bougies-table':'07', 'plan-travail':'12', four:'14', frigo:'14', 'lave-vaisselle':'14', 'micro-ondes':'15', cuisine:'16', vitres:'17', 'coin-lit-gauche':'11' } };
+function modeleDe(id){ const l = MODELES_LOCAUX[slug()]; if(l && l[id]) return 'photos-menage/' + slug() + '/' + l[id] + '.jpg'; return MODELES_FIXES[id] || modeles[id]; }
 function modeleUrl(id){ return /\.jpg$/.test(id) ? id : 'https://lh3.googleusercontent.com/d/' + id + '=w1000'; }
 function saveModeles(s){ try { localStorage.setItem('modeles-' + s, JSON.stringify(modeles)); } catch(e){} }
 async function loadModeles(s){
@@ -1361,7 +1364,7 @@ function renderItem(it){
   it.photos.forEach(p => {
     const list = (S && S.photos[p.id]) || [];
     const nc = S && S.nc[p.id];
-    const m = MODELES_FIXES[p.id] || modeles[p.id];
+    const m = modeleDe(p.id);
     photosHtml += '<div class="slot' + (list.length || nc ? ' ok' : '') + '">' +
       '<div class="slot-title">📷 ' + p.label + (list.length ? ' ✓' : '') + (nc ? ' — non concerné' : '') + '</div>' +
       '<div class="slot-row">' +
@@ -1572,7 +1575,7 @@ function photoAvecModele(label, m){
 
 async function shoot(slotId, label, it){
   if(!S){ alert('▶️ Appuyez d\'abord sur « Je commence le ménage » (en haut).'); return; }
-  const m = MODELES_FIXES[slotId] || modeles[slotId];
+  const m = modeleDe(slotId);
   const f = m ? await photoAvecModele(label, m) : await prendrePhoto();
   if(!f) return;
   const heure = new Date().toISOString(); // heure de la photo, prise par le téléphone
